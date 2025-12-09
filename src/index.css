@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+html, body {
+  height: 100vh;
+  background-color: black;
+  color: white;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+
+
+  
+
+.noisy {
+  @apply absolute inset-0 w-full h-full bg-[url('/images/noise.png')];
+}
+
